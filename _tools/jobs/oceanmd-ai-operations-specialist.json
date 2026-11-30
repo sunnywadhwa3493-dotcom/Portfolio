@@ -1,0 +1,34 @@
+{
+ "company": "OceanMD",
+ "role": "AI Operations Specialist",
+ "variant": "ai",
+ "headline": "AI Operations and Client Launches | Early Access Programs, Clinic Onboarding, AI Workflow Automation | MBBS-Trained Physician",
+ "summary": "I spent four years at Greenway Health, a US EHR and practice-management software company, getting close to 200 client practices live: discovery, workflow setup, training, go-live and the follow-up after it. I took what practices told me and turned it into feature requests for product, and many of those features shipped. Since Aug 2025 I was clinical lead on Greenway's AI-first EHR. I built Roovero and Pawlentine myself with Claude Code and Codex, so I'm used to wiring APIs, webhooks and automations together and checking AI output before anyone relies on it. Roovero has 5 paying pilot clients.",
+ "greenway_bullets": [
+  "Got close to 200 client practices live, several at a time, from discovery and workflow documentation through setup, go-live and follow-up, as the client's main contact.",
+  "Ran onboarding, demos and check-ins with providers, nurses and practice staff, and trained 200+ end users on new workflows and features.",
+  "Collected client pain points, organised them into feature requests for product teams, and followed them through; many shipped to clients with positive feedback.",
+  "Clinical lead for a new AI-first EHR from Aug 2025: mapped workflows, scoped where agentic automation could take routine work off staff, and built React prototypes before engineering handoff.",
+  "Reviewed defects and patient safety issues through stage-gate release on the Patient Safety and Functional Advisory Committees.",
+  "Presented to clients and at the Greenway Engage provider conference."
+ ],
+ "skills": [
+  ["Operations and launches", "client onboarding, early feedback sessions, project plans and milestones, cross-team coordination, training materials, adoption follow-up"],
+  ["AI and automation", "LLM APIs, prompt design, agentic workflow scoping, checking AI output against rubrics, n8n, webhooks, AI-assisted build with Claude Code and Codex"],
+  ["Tools", "GitHub, React, Firebase, Next.js, Instagram Graph API, Razorpay billing and webhooks"]
+ ],
+ "thesis_html": "Launches go better when someone has <em>sat with the clinic</em> and can also wire up the automation.",
+ "facts": [
+  ["~200", "Client practices implemented"],
+  ["200+", "End users trained"],
+  ["5", "Paying pilot clients on Roovero"],
+  ["4 years", "Health tech at Greenway Health"]
+ ],
+ "why_fit": [
+  ["Client launches and early access", "Close to 200 go-lives", "Onboarding, demos, check-ins and feedback sessions with practices were my weekly work at Greenway."],
+  ["Hands-on AI for operations", "Built two products with AI tools", "I built Roovero and Pawlentine with Claude Code and Codex, using LLM APIs, webhooks and automations."],
+  ["Healthcare as an asset", "EHR vendor plus clinical practice", "Four years at an EHR company and years of clinical work as an MBBS-trained physician."]
+ ],
+ "cases": ["aiehr", "roovero", "impl", "training"],
+ "resume_file": "Sampreeth_Wadhwa_Resume.pdf"
+}
