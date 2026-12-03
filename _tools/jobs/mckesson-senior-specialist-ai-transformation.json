@@ -1,0 +1,34 @@
+{
+ "company": "McKesson",
+ "role": "Senior Specialist, AI Transformation",
+ "variant": "ai",
+ "headline": "AI Transformation in Healthcare Operations | Workflow Analysis, Pilots, Adoption and Change | MBBS-Trained Physician",
+ "summary": "I spent four years at Greenway Health, a US EHR and practice-management software company, working inside the day-to-day workflows of close to 200 client practices. I mapped how their front desk, clinical and billing work actually ran, found where it broke, and turned that into features product teams shipped. From Aug 2025 I was clinical lead on Greenway's AI-first EHR, scoping which tasks agentic automation could take over and where a person had to stay in the loop. I also grade frontier models against rubrics I write, and I built Roovero and Pawlentine myself with Claude Code and Codex. Roovero has 5 paying pilot clients.",
+ "greenway_bullets": [
+  "Worked with close to 200 client practices on discovery, documenting pain points and workflows, and designing and configuring practice-specific workflows and widgets through go-live and follow-up.",
+  "Clinical lead for a new AI-first EHR from Aug 2025: built provider personas and user goals, mapped workflows from check-in to sign-off, scoped where agentic automation fit, and built React prototypes before engineering handoff.",
+  "Built workflow widgets tied to coding and billing, such as a growth-chart widget that flags a BMI above threshold and suggests the matching Z code for the provider to accept.",
+  "Turned client pain points into feature requests with product teams and followed them through; many shipped to clients with positive feedback.",
+  "Trained 200+ end users, including providers, nurse practitioners, nurses and medical assistants, on new workflows and features.",
+  "Triaged defects and patient safety issues through stage-gate release on the Patient Safety and Functional Advisory Committees; presented at the Greenway Engage provider conference."
+ ],
+ "skills": [
+  ["Transformation work", "workflow analysis, requirements gathering, use-case scoping, pilot coordination, outcome tracking, stakeholder updates, training and change support"],
+  ["AI", "agentic workflow scoping, LLM evaluation and scoring rubrics, prompt design, multi-model API routing, AI-assisted build with Claude Code and Codex, n8n"],
+  ["Healthcare", "ambulatory EHR and practice-management workflows, coding and billing touchpoints in the EHR, patient safety review, clinical practice as an MBBS-trained physician"]
+ ],
+ "thesis_html": "An AI pilot works when someone has <em>walked the workflow</em> first and can say what the tool should change.",
+ "facts": [
+  ["~200", "Client practices implemented"],
+  ["200+", "End users trained"],
+  ["4 years", "Health tech at Greenway Health"],
+  ["5", "Paying pilot clients on Roovero"]
+ ],
+ "why_fit": [
+  ["Workflow evaluation and requirements", "Close to 200 practices", "Discovery, workflow documentation and configuration across clinical, front desk and billing work was my weekly job at Greenway."],
+  ["AI and automation use cases", "AI-first EHR clinical lead", "I scoped where agentic automation could take routine work off staff and prototyped it before engineering built it."],
+  ["Pilots, adoption and change", "200+ users trained", "I took features from client request to release and trained the people who had to use them."]
+ ],
+ "cases": ["aiehr", "roovero", "impl", "aieval"],
+ "resume_file": "Sampreeth_Wadhwa_Resume.pdf"
+}
