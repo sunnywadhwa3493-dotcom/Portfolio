@@ -1,0 +1,35 @@
+{
+ "company": "TELUS Health",
+ "role": "Project Manager II, EMR Implementation",
+ "variant": "impl",
+ "headline": "EMR Implementation and Client Project Delivery | Ambulatory Practices | Change Management and Training | MBBS-Trained Physician",
+ "summary": "Four years at Greenway Health, a US ambulatory EHR and practice management company, implementing and supporting close to 200 client practices. I worked directly with each client: discovery, documenting pain points and workflows, configuring the system around how the practice runs, supporting setup and training the staff. I trained 200+ providers, nurse practitioners, nurses and medical assistants, and did all of it remotely. I also raised defects and patient safety risks through stage-gate release and turned client problems into features that shipped. MBBS-trained physician based in Ontario.",
+ "greenway_bullets": [
+  "Implemented and supported close to 200 client practices: discovery, documenting pain points and current workflows, configuration, setup support and training.",
+  "Designed and configured practice-specific workflows and widgets, for example a growth-chart widget that flags a BMI above a threshold and suggests the related code for the provider to accept.",
+  "Trained 200+ end users, including providers, nurse practitioners, nurses and medical assistants, and helped practices through the change in how they work.",
+  "Worked across client, product and design teams, turning recurring client pain points into feature requests; many shipped to clients with positive feedback.",
+  "Triaged defects and patient safety issues through stage-gate release on the Patient Safety Committee, Functional Advisory Committee and Clinical Content Team.",
+  "Clinical lead for a new AI-first EHR from Aug 2025: provider personas, workflow mapping and React prototypes before engineering handoff.",
+  "Presented to clients and at the Greenway Engage provider conference (50 attendees)."
+ ],
+ "skills": [
+  ["Implementation", "client discovery, workflow mapping, EMR configuration, setup support, issue and risk triage, stakeholder communication"],
+  ["Change and training", "role-based EMR training, remote sessions, SOP writing, adoption support, client presentations"],
+  ["Clinical and tools", "outpatient, emergency and ICU workflows; patient safety review; React, GitHub, Claude Code, Codex, n8n"]
+ ],
+ "thesis_html": "An EMR project is finished when the clinic can <em>run its day</em> on it.",
+ "facts": [
+  ["~200", "Client practices implemented"],
+  ["4 years", "Ambulatory EHR implementation at Greenway Health"],
+  ["200+", "Providers, nurses and MAs trained"],
+  ["MBBS", "Physician-trained, 2020"]
+ ],
+ "why_fit": [
+  ["EMR implementation", "~200 practices", "Discovery, configuration, setup support and training with ambulatory practices."],
+  ["Client-facing role", "Four years, fully remote", "I worked directly with practices and their staff, and with product and design teams on what they needed."],
+  ["Clinical environment", "MBBS-trained physician", "I have worked in outpatient, emergency and ICU settings, so I know what a system change does to a clinic day."]
+ ],
+ "cases": ["impl", "training", "safety", "aiehr"],
+ "resume_file": "Sampreeth_Wadhwa_Resume.pdf"
+}
