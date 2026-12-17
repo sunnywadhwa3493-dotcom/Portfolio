@@ -1,0 +1,35 @@
+{
+ "company": "OceanMD",
+ "role": "Senior Program Account Manager, Atlantic Canada",
+ "variant": "impl",
+ "headline": "Healthcare Software Delivery and Client Accounts | Remote Client Work, EMR Workflows, Risk and Issue Follow-up | MBBS-Trained Physician",
+ "summary": "I spent four years working remotely for Greenway Health, a US EHR and practice management software company, implementing and supporting close to 200 client practices. I ran discovery with each one, wrote down their workflows and problems, agreed on what would change, and worked with product and design to get it done. I also sat on Greenway's Patient Safety and Functional Advisory Committees, where defects and risks were reviewed before each release. From Aug 2025 I was clinical lead on an AI-first EHR. MBBS-trained physician based in Ontario, able to travel.",
+ "greenway_bullets": [
+  "Implemented and supported close to 200 client practices in a remote role: discovery, documenting pain points and workflows, configuration, setup support and training.",
+  "Worked between clients and internal product, design and clinical teams, so that what a practice asked for was written down, assigned and followed up.",
+  "Turned recurring client problems into feature requests; many shipped to clients with positive feedback.",
+  "Triaged defects and patient safety issues through stage-gate release on the Patient Safety Committee, Functional Advisory Committee and Clinical Content Team.",
+  "Clinical lead for a new AI-first EHR from Aug 2025: provider personas, workflow mapping, scoping agentic automation and React prototypes before engineering handoff.",
+  "Trained 200+ end users, including providers, nurse practitioners, nurses and medical assistants.",
+  "Presented to clients and at the Greenway Engage provider conference (50 attendees)."
+ ],
+ "skills": [
+  ["Program and account work", "remote client meetings, discovery, written summaries and action items, risk and issue triage, cross-team coordination"],
+  ["Healthcare systems", "ambulatory EHR configuration and workflows, patient safety review, clinical content, role-based training"],
+  ["AI and tools", "Claude Code, Codex, LLM APIs, prompt design, n8n, GitHub, React"]
+ ],
+ "thesis_html": "A provincial rollout is many clinics, each with <em>its own way of working</em>.",
+ "facts": [
+  ["~200", "Client practices implemented"],
+  ["4 years", "Remote EHR work at Greenway Health"],
+  ["200+", "Providers, nurses and MAs trained"],
+  ["MBBS", "Physician-trained, 2020"]
+ ],
+ "why_fit": [
+  ["Remote work with many clients", "Four years inside an EHR vendor", "I documented and configured clinic workflows for close to 200 practices in a remote role, and took changes to product teams."],
+  ["Finding and escalating risks", "Patient safety and advisory committees", "I triaged defects and safety issues with several teams before releases could go out."],
+  ["Keeping teams together", "Clinical lead on an AI-first EHR", "I worked with product, design and engineering on who the users were, how their day went and what could be automated."]
+ ],
+ "cases": ["impl", "safety", "aiehr", "training"],
+ "resume_file": "Sampreeth_Wadhwa_Resume.pdf"
+}
