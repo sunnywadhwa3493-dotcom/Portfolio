@@ -1,0 +1,35 @@
+{
+ "company": "TransForm Shared Service Organization",
+ "role": "Clinical Informatics Specialist",
+ "variant": "impl",
+ "headline": "Clinical Informatics and EHR Implementation | MBBS-Trained Physician, Emergency and ICU",
+ "summary": "MBBS-trained physician with hospital emergency and ICU practice and four years implementing an EHR at Greenway Health. I documented workflows for close to 200 client practices, configured the system to fit how they actually work, trained 200+ providers, nurses and medical assistants, and stayed on after go-live to fix what got in their way. On the Patient Safety Committee I triaged safety issues and defects through stage-gate release. My system experience is ambulatory (Greenway), not a hospital HIS such as MEDITECH or Oracle Health, and I am not a regulated health professional in Ontario.",
+ "greenway_bullets": [
+  "Implemented and supported close to 200 client practices: discovery, documenting pain points and workflows, configuring practice-specific workflows and widgets, and setup.",
+  "Trained 200+ end users, including providers, nurse practitioners, nurses and medical assistants, and supported adoption after go-live.",
+  "Built clinical decision support content, such as a growth-chart widget that flags BMI above a threshold and suggests the matching Z code for the provider to accept.",
+  "Patient Safety Committee and Functional Advisory Committee member: triaged defects and patient safety issues through stage-gate release.",
+  "Turned client pain points into feature requests with product teams; many of the features I shaped shipped with good client feedback.",
+  "Clinical lead for a new AI-first EHR from Aug 2025: provider personas, workflow mapping and React prototypes before engineering handoff.",
+  "Presented to clients and at the Greenway Engage provider conference (50 attendees)."
+ ],
+ "skills": [
+  ["Clinical informatics", "workflow mapping, current and future state design, configuration, testing, adoption support, education and training"],
+  ["Clinical", "emergency medicine, ICU, outpatient care, patient safety review, clinical literature review"],
+  ["Delivery", "stakeholder liaison, change management, documentation, go-live and post-implementation support"]
+ ],
+ "thesis_html": "I design the build around <em>the clinician on shift</em>.",
+ "facts": [
+  ["~200", "Client practices implemented"],
+  ["200+", "Clinicians and staff trained"],
+  ["4 years", "EHR work at Greenway Health"],
+  ["MBBS", "Physician-trained, 2020"]
+ ],
+ "why_fit": [
+  ["Liaison", "Clinicians and IT", "Main clinical contact for close to 200 practices and their product teams."],
+  ["Workflow and adoption", "Mapped, built, trained", "Workflows documented, configured and taught to 200+ users."],
+  ["Patient safety", "Safety issues triaged", "Patient Safety Committee work through stage-gate release."]
+ ],
+ "cases": ["impl", "training", "safety"],
+ "resume_file": "Sampreeth_Wadhwa_Resume.pdf"
+}

@@ -1,0 +1,33 @@
+{
+ "company": "Indegene",
+ "role": "Medical Information & AI Compliance Subject Matter Expert",
+ "variant": "ai",
+ "headline": "Medical AI Quality and Evaluation | Clinical Accuracy Review | MBBS-Trained Physician",
+ "summary": "MBBS-trained physician who reviews AI-generated medical answers for a living. At Outlier since December 2025 I write clinical prompts and expert reference answers, build scoring rubrics, and grade ChatGPT, Gemini and Claude on accuracy, including answers that sound right but are clinically wrong. Before that I spent four years as Clinical Advisor at Greenway Health, where I sat on the Patient Safety Committee, triaged defects and safety issues through stage-gate release, and reviewed clinical literature for EHR content. I built and shipped two LLM products myself (Roovero, now with paying pilot clients, and Pawlentine, in beta). I have not worked in a pharma medical information team yet.",
+ "greenway_bullets": [
+  "Patient Safety Committee member: triaged defects and patient safety issues from detection through stage-gate release, with clear escalation and documentation.",
+  "Reviewed clinical literature on the Clinical Content Team so EHR clinical content stayed accurate and evidence-based.",
+  "Clinical lead for a new AI-first EHR from Aug 2025: provider personas, workflow mapping, scoping agentic automation and React prototypes before engineering handoff.",
+  "Turned recurring client problems from close to 200 practices into written requirements and feature requests; many shipped to clients.",
+  "Worked with product, engineering and functional advisory teams to test and accept clinical features before release."
+ ],
+ "skills": [
+  ["AI quality", "LLM output review, hallucination spotting, scoring rubrics, acceptance criteria, ChatGPT, Gemini and Claude, prompt design"],
+  ["Medical review", "clinical literature review, evidence-based content, patient safety triage, defect root cause and escalation"],
+  ["Build", "LLM APIs, multi-model routing, RAG support pipeline, Claude Code, Codex, React"]
+ ],
+ "thesis_html": "I check medical AI the way a <em>physician</em> reads an answer.",
+ "facts": [
+  ["Since Dec 2025", "Grading medical AI at Outlier"],
+  ["3 models", "ChatGPT, Gemini, Claude compared"],
+  ["4 years", "Patient safety and clinical content, Greenway"],
+  ["MBBS", "Physician-trained, 2020"]
+ ],
+ "why_fit": [
+  ["AI accuracy", "I already grade medical AI", "Reference answers, rubrics and side-by-side grading at Outlier."],
+  ["Compliance mindset", "Safety issues triaged to release", "Patient Safety Committee work at Greenway, with escalation and documentation."],
+  ["Requirements", "Clinical needs into specs", "Requirements and acceptance testing with product teams; two LLM products built myself."]
+ ],
+ "cases": ["aieval", "safety", "aiehr", "roovero"],
+ "resume_file": "Sampreeth_Wadhwa_Resume.pdf"
+}
