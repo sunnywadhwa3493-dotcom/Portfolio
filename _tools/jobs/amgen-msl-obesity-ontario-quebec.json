@@ -1,0 +1,71 @@
+{
+ "company": "Amgen",
+ "role": "Medical Science Liaison, Obesity and Related Conditions (Ontario/Quebec)",
+ "variant": "impl",
+ "headline": "MBBS-Trained Physician | Scientific Exchange, Clinician Education and Field Insights",
+ "summary": "MBBS-trained physician with emergency, ICU, occupational health and outpatient practice, plus four years at Greenway Health working directly with clinicians in close to 200 client practices. I explain clinical evidence to providers in a way they can act on: I reviewed clinical literature for evidence-based EHR content, presented at Greenway's provider conference, and trained 200+ providers, nurse practitioners, nurses and medical assistants. I also built a growth-chart widget that flags a patient's BMI above a threshold and suggests the matching Z code, so weight-related care gets documented. I sat on the Patient Safety Committee and now write clinical rubrics that test AI models for accuracy at Outlier. I have not worked as an MSL yet and want to bring this clinician-facing work into medical affairs.",
+ "greenway_bullets": [
+  "Main clinical contact for close to 200 client practices: listened to providers, documented their pain points and turned them into product decisions, much like gathering field insights.",
+  "Reviewed clinical literature on the Clinical Content Team to keep EHR clinical content evidence-based and current with guidelines.",
+  "Presented clinical and product concepts at the Greenway Engage provider conference (about 50 attendees) and to client clinical leadership.",
+  "Designed and delivered training for 200+ providers, nurse practitioners, nurses and medical assistants.",
+  "Built a growth-chart widget that flags BMI above a US-score threshold and suggests the relevant Z code for billing; the provider reviews and accepts.",
+  "Patient Safety Committee member: triaged patient safety issues and defects through stage-gate release, with clear escalation and documentation."
+ ],
+ "skills": [
+  [
+   "Scientific exchange",
+   "clinical literature review, evidence synthesis, peer-to-peer discussion with providers, presentations to clinicians and leadership"
+  ],
+  [
+   "Stakeholder work",
+   "long-term relationships with practices, clinician education, gathering and reporting insights, cross-functional work with product and leadership"
+  ],
+  [
+   "Clinical",
+   "emergency medicine, critical care, outpatient care, occupational health, patient safety review, clinical AI evaluation"
+  ]
+ ],
+ "thesis_html": "Good science only helps when a <em>clinician</em> can use it.",
+ "facts": [
+  [
+   "MBBS",
+   "Physician-trained, 2020"
+  ],
+  [
+   "~200",
+   "Client practices implemented"
+  ],
+  [
+   "200+",
+   "Clinicians and staff trained"
+  ],
+  [
+   "4 years",
+   "Health tech at Greenway Health"
+  ]
+ ],
+ "why_fit": [
+  [
+   "Scientific exchange",
+   "Evidence to clinicians",
+   "Clinical literature review for EHR content; provider conference talk; daily work with providers."
+  ],
+  [
+   "Relationships",
+   "Trusted by practices",
+   "Main clinical contact for close to 200 practices; field-style insight gathering for product teams."
+  ],
+  [
+   "Compliance",
+   "Safety first",
+   "Patient Safety Committee triage and documentation; accuracy rubrics for medical AI at Outlier."
+  ]
+ ],
+ "cases": [
+  "training",
+  "safety",
+  "aieval"
+ ],
+ "resume_file": "Sampreeth_Wadhwa_Resume.pdf"
+}
