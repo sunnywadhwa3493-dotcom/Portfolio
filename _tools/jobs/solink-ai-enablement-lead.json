@@ -1,0 +1,34 @@
+{
+ "company": "Solink",
+ "role": "AI Enablement Lead",
+ "variant": "ai",
+ "headline": "AI Enablement and Adoption | Role-Based Training, Change Support, Responsible AI Use | MBBS-Trained Physician",
+ "summary": "I spent four years at Greenway Health, a US EHR and practice-management software company, helping people change how they work. I implemented and supported close to 200 client practices and trained 200+ providers, nurses and medical assistants, each group on its own workflow. From Aug 2025 I was clinical lead on Greenway's AI-first EHR, scoping which tasks agentic automation could take over and where a person had to stay in charge. I use AI hands-on every week: I grade ChatGPT, Gemini and Claude against rubrics I write, and I built Roovero and Pawlentine myself with Claude Code and Codex. Roovero has 5 paying pilot clients.",
+ "greenway_bullets": [
+  "Trained 200+ end users, including providers, nurse practitioners, nurses and medical assistants, with sessions built around what each role does in a normal day.",
+  "Implemented and supported close to 200 client practices: discovery, documenting pain points and workflows, configuring practice-specific workflows and widgets, and follow-up on what people were not using and why.",
+  "Clinical lead for a new AI-first EHR from Aug 2025: built provider personas and user goals, mapped workflows, scoped where agentic automation fit, and built React prototypes before engineering handoff.",
+  "Turned recurring friction into feature requests with product teams; many shipped to clients with positive feedback.",
+  "Sat on the Patient Safety and Functional Advisory Committees with colleagues from other teams, triaging defects and patient safety issues through stage-gate release.",
+  "Presented at the Greenway Engage provider conference (50 attendees) and to clients."
+ ],
+ "skills": [
+  ["Enablement", "role-based training, workshops, needs discovery, workflow documentation, SOPs, adoption follow-up, change support"],
+  ["AI", "prompt design, LLM evaluation and scoring rubrics, agentic workflow scoping, human review points, Claude Code, Codex, n8n, multi-model API routing"],
+  ["Working across teams", "product, engineering, clinical and client leadership; committee work; conference and client presentations"]
+ ],
+ "thesis_html": "People adopt AI when someone shows them what it changes in <em>their own</em> workday.",
+ "facts": [
+  ["200+", "End users trained at Greenway"],
+  ["~200", "Client practices implemented"],
+  ["500+", "People trained in occupational health"],
+  ["5", "Paying pilot clients on Roovero"]
+ ],
+ "why_fit": [
+  ["Role-based AI learning", "200+ users trained, by role", "Physicians, nurses and medical assistants each got training built on their own tasks. I would do the same for each department."],
+  ["Adoption and change", "Close to 200 practices", "I found out why people avoided a new workflow, fixed what I could, and took the rest to product teams."],
+  ["Practical, responsible AI use", "Daily hands-on work", "I grade frontier models for accuracy, scoped human review into an AI-first EHR, and built two products with AI tools."]
+ ],
+ "cases": ["aiehr", "roovero", "training", "aieval"],
+ "resume_file": "Sampreeth_Wadhwa_Resume.pdf"
+}
