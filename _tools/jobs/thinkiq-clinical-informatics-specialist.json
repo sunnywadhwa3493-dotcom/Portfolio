@@ -1,0 +1,72 @@
+{
+ "company": "ThinkIQ Consulting",
+ "role": "Clinical Informatics Specialist, Hospital EHR",
+ "variant": "impl",
+ "headline": "Clinical Informatics and EHR Implementation | MBBS-Trained Physician, Emergency, ICU and Outpatient",
+ "summary": "MBBS-trained physician with emergency, ICU and outpatient practice, then four years as a Clinical Advisor at Greenway Health implementing an EHR. For close to 200 client practices I documented current workflows and pain points, ran discovery with providers and staff, configured practice-specific workflows and clinical content, and trained 200+ providers, nurses and medical assistants. On the Patient Safety Committee I triaged defects and safety issues through stage-gate release. My EHR work is ambulatory (Greenway), not a hospital CIS, and I am not a regulated health professional in Canada.",
+ "greenway_bullets": [
+  "Implemented and supported close to 200 client practices: discovery, documenting current workflows and pain points, configuring practice-specific workflows and widgets, and setup.",
+  "Ran discovery with providers, nurses and practice leads and documented how each practice actually worked before designing and configuring its workflows.",
+  "Built clinical decision support content, such as a growth-chart widget that flags BMI above a threshold and suggests the matching Z code for the provider to accept.",
+  "Trained 200+ end users, including providers, nurse practitioners, nurses and medical assistants, and supported them after go-live.",
+  "Patient Safety Committee and Functional Advisory Committee member: triaged defects and patient safety issues through stage-gate release.",
+  "Turned client pain points into feature requests with product teams; many of the features I shaped shipped with good client feedback.",
+  "Clinical lead for a new AI-first EHR from Aug 2025: provider personas, workflow mapping and React prototypes before engineering handoff."
+ ],
+ "skills": [
+  [
+   "Clinical informatics",
+   "current and future state workflow mapping, discovery with clinicians, clinical content and decision support, defect triage before release"
+  ],
+  [
+   "Adoption",
+   "training content by role, go-live and post go-live support, feedback loops to product teams"
+  ],
+  [
+   "Clinical",
+   "emergency medicine, ICU, outpatient care, patient safety review, clinical literature review"
+  ]
+ ],
+ "thesis_html": "I map the workflow <em>with the clinicians who run it</em>.",
+ "facts": [
+  [
+   "~200",
+   "Client practices implemented"
+  ],
+  [
+   "200+",
+   "Clinicians and staff trained"
+  ],
+  [
+   "4 years",
+   "EHR work at Greenway Health"
+  ],
+  [
+   "MBBS",
+   "Physician-trained, 2020"
+  ]
+ ],
+ "why_fit": [
+  [
+   "Workflow design",
+   "Current state to approved workflow",
+   "Discovery and workflow documentation for close to 200 practices."
+  ],
+  [
+   "Clinical content",
+   "Clinical content and decision support",
+   "Built content such as a BMI growth-chart widget with Z code suggestions."
+  ],
+  [
+   "Go-live",
+   "Training and support",
+   "Trained 200+ users and stayed on after go-live to fix what got in their way."
+  ]
+ ],
+ "cases": [
+  "impl",
+  "training",
+  "safety"
+ ],
+ "resume_file": "Sampreeth_Wadhwa_Resume.pdf"
+}
